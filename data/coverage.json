@@ -1,376 +1,376 @@
 {
-  "measuredAt": "2026-12-13T19:44:16.738Z",
+  "measuredAt": "2026-12-20T10:34:54.226Z",
   "blocks": {
-    "from": 1936557,
-    "to": 1937556,
+    "from": 1941276,
+    "to": 1942275,
     "count": 1000
   },
   "summary": {
-    "total": 12273,
-    "recognized": 6115,
-    "infra": 5070,
-    "rest": 7203,
-    "restRecognized": 1045,
+    "total": 11960,
+    "recognized": 5963,
+    "infra": 5127,
+    "rest": 6833,
+    "restRecognized": 836,
     "skipped": 0
   },
   "byKind": {
-    "oracle-datapoint": 2539,
+    "oracle-datapoint": 2538,
     "mining-emission": 1000,
-    "mining-fees": 887,
-    "transfer": 413,
-    "wallet-internal": 286,
-    "mining-reward": 267,
-    "spectrum-n2t": 237,
-    "oracle-refresh": 175,
-    "oracle-v1-epoch": 101,
-    "oracle-v1-collect": 101,
-    "fee-only": 91,
-    "sigmausd": 13,
-    "rosen-in": 3,
-    "rosen-out": 2
+    "mining-fees": 881,
+    "transfer": 380,
+    "wallet-internal": 310,
+    "mining-reward": 240,
+    "oracle-v1-epoch": 157,
+    "oracle-v1-collect": 156,
+    "oracle-refresh": 155,
+    "spectrum-n2t": 106,
+    "rosen-in": 16,
+    "fee-only": 16,
+    "rosen-out": 4,
+    "sigmausd": 4
   },
   "byContract": [
     {
       "template": "f42eb2743e9e",
-      "txs": 3118,
+      "txs": 3211,
       "names": [],
       "sampleContract": "WvonkGz7pj74cH7K3ZQvkwp9…",
       "distinctAddresses": 1,
-      "exampleTx": "dc6f97de257d85ea484a717aa32c9bc21345d69c0a8b1587ae69665fada5bf01"
+      "exampleTx": "8a077f229449e5508f53888b7379691a117c66cf868ed99a3da2aa829e5f3b46"
     },
     {
       "template": "e50cf660a7c4",
-      "txs": 1074,
+      "txs": 752,
       "names": [],
       "sampleContract": "3VaP5ZZQFaC1ucEnpUue1Zfg…",
       "distinctAddresses": 1,
-      "exampleTx": "8e24962f836690573daf45a75280135ef0e61974994083ac2445cb203e97b2c2"
+      "exampleTx": "5b81b1af942958fc30c432a7d3e97e143a05be52e8215d40ea64acd602058766"
     },
     {
       "template": "8592b8bdad09",
-      "txs": 402,
+      "txs": 436,
       "names": [],
       "sampleContract": "5r7K4icftQcNMNrkL5g8hCCr…",
       "distinctAddresses": 1,
-      "exampleTx": "5714ac7c501e3db1745207f4e027e77f27405166da0aa4fad2d565f26e27f049"
-    },
-    {
-      "template": "101d130eface",
-      "txs": 288,
-      "names": [],
-      "sampleContract": "66kN69eoEezGXj2LmTFQ6F9c…",
-      "distinctAddresses": 1,
-      "exampleTx": "89be96903bd1625af58641d1bd57184a3813a037f1712bb50365ae54b57057d5"
-    },
-    {
-      "template": "e239d1e148cc",
-      "txs": 273,
-      "names": [],
-      "sampleContract": "pfv8kG3uz6zuRRDNJY3Brbfm…",
-      "distinctAddresses": 7,
-      "exampleTx": "10b9d37e8400566e590d7af5438413d1453b6199bd4d531a98d6bd11ce9aaa21"
-    },
-    {
-      "template": "633fca7a2f8a",
-      "txs": 240,
-      "names": [],
-      "sampleContract": "5dvtLSZsZvnb1Atoe1S2Wqxs…",
-      "distinctAddresses": 3,
-      "exampleTx": "4b8039f59f9adbc7fcd9a057b2f63c961963569bf56ebfcd1eb5ec6ee32a1c3f"
-    },
-    {
-      "template": "1cee292189f3",
-      "txs": 200,
-      "names": [],
-      "sampleContract": "4CXJ3oDs6zN1V62Z2JoJjQbg…",
-      "distinctAddresses": 1,
-      "exampleTx": "26108f724cfcbf0bfc64187672a377a59e73f9dce5fcbe96dadd185e9c52cc2d"
-    },
-    {
-      "template": "394220188790",
-      "txs": 192,
-      "names": [],
-      "sampleContract": "4bvZT5H4tkhhnLxPzyp7MooT…",
-      "distinctAddresses": 1,
-      "exampleTx": "9971ba6f6c588ff23ca08c8ea5107e334f2a89908ba0f2feed6d13ae2ca150da"
-    },
-    {
-      "template": "6e44e34d8360",
-      "txs": 192,
-      "names": [],
-      "sampleContract": "foqgf3Ys6E6JCr9CA4KQM3H9…",
-      "distinctAddresses": 1,
-      "exampleTx": "ad0dfaf4caf85e2c3d6f77fd5a66e5ab22fd796855bdd1ed9082f9bdef2f65cb"
-    },
-    {
-      "template": "8bff37653257",
-      "txs": 170,
-      "names": [],
-      "sampleContract": "kFBAH8xZFFQJ1xGUfc5uRZAX…",
-      "distinctAddresses": 3,
-      "exampleTx": "8d7de5a5c551f29637d3cdc070ffaf5ae52df52b58683053b889bf189c502a4d"
+      "exampleTx": "1e4900f0dbf65599fcd804edcc0d72cc70d1ae225572498ec3efbd13c221951f"
     },
     {
       "template": "3f10eb0f2e15",
-      "txs": 115,
+      "txs": 435,
       "names": [],
       "sampleContract": "2Eit2LFRqu2Mo33z3pYTJRHN…",
+      "distinctAddresses": 4,
+      "exampleTx": "475782a9eabc74d93cee092d45237e73f5ff3d87d49e287af573bfce6814dfd7"
+    },
+    {
+      "template": "633fca7a2f8a",
+      "txs": 235,
+      "names": [],
+      "sampleContract": "5dvtLSZsZvnb1Atoe1S2Wqxs…",
       "distinctAddresses": 2,
-      "exampleTx": "d5c732c291df0cc7149bde2515b700bf6d8ac6b5dcbff3f4116caa61f73d31f9"
+      "exampleTx": "dbf9cec3445af2fa05e1321048e3d6b3bf4782eb7cb1db601aa0e0382e22233c"
     },
     {
-      "template": "73b47242d115",
-      "txs": 80,
+      "template": "394220188790",
+      "txs": 211,
       "names": [],
-      "sampleContract": "Kbx9nExB6YLY9nPm63BnE4c8…",
+      "sampleContract": "4bvZT5H4tkhhnLxPzyp7MooT…",
       "distinctAddresses": 1,
-      "exampleTx": "151944123c5a7d759ec98d0f5ca7e485a0b1954f5bac31dff90c075524ef6f2c"
+      "exampleTx": "1e4900f0dbf65599fcd804edcc0d72cc70d1ae225572498ec3efbd13c221951f"
     },
     {
-      "template": "2d0998663197",
-      "txs": 40,
+      "template": "6e44e34d8360",
+      "txs": 209,
       "names": [],
-      "sampleContract": "a3UNMCjJGBZ9PRyvgE4ALQxv…",
+      "sampleContract": "foqgf3Ys6E6JCr9CA4KQM3H9…",
       "distinctAddresses": 1,
-      "exampleTx": "7107518be0b5291b1b5811e828cc268bcadd8d81f0981c8abcb2cd0bd2fb5564"
+      "exampleTx": "2e73963fa0bf5a3ce85eb6045e5c3d4430fc97c3307be8edc057893c52a3e497"
     },
     {
-      "template": "224a885cc927",
-      "txs": 37,
+      "template": "1cee292189f3",
+      "txs": 195,
       "names": [],
-      "sampleContract": "4MQyMKvMbnCJG3aJ",
+      "sampleContract": "4CXJ3oDs6zN1V62Z2JoJjQbg…",
       "distinctAddresses": 1,
-      "exampleTx": "74bdbbf023baca6e52ada03b3ede90c2d0ac9f1af7464635abd85ed849ff084a"
+      "exampleTx": "eded32b6db7f200d2e610b98ad4cdc0a8958ff1d940d15ead3cf1db2f4cf5d3a"
+    },
+    {
+      "template": "8bff37653257",
+      "txs": 119,
+      "names": [],
+      "sampleContract": "kFBAH8xZFFQJ1xGUfc5uRZAX…",
+      "distinctAddresses": 4,
+      "exampleTx": "bbdd8be0b31166e61e539506f49eca937a9a2bd4c59f132ef97dc305bfda5e83"
     },
     {
       "template": "b47f1fa74eb1",
-      "txs": 31,
+      "txs": 114,
       "names": [],
       "sampleContract": "USNVj4qoyg7U7C6EpdFGHNzi…",
       "distinctAddresses": 1,
-      "exampleTx": "57a4fa1a0dd89ae7ecc7a1c75bc0966b8283f0056187b1cc207655c68c1531e8"
+      "exampleTx": "f6e893b5f8aaf292077652f7550649e412050ef209f09cbb875749724dab8788"
+    },
+    {
+      "template": "7e301314b850",
+      "txs": 64,
+      "names": [],
+      "sampleContract": "biUW1qfC3haTMJBUqKkKHHoW…",
+      "distinctAddresses": 2,
+      "exampleTx": "b3b345d69d41b21c0f9ae2a5dff922f3180a50acedc19c64f403359b9f509256"
+    },
+    {
+      "template": "101d130eface",
+      "txs": 59,
+      "names": [],
+      "sampleContract": "66kN69eoEezGXj2LmTFQ6F9c…",
+      "distinctAddresses": 1,
+      "exampleTx": "25dc93b572d640b2ac5af5f52291bb8f7a90d08e2ec69fc588af5a33cf1e1aa7"
     },
     {
       "template": "3af561cd7437",
-      "txs": 19,
+      "txs": 51,
       "names": [],
-      "sampleContract": "NY4PEzZ7VfjxH2v4bXAdi6zE…",
-      "distinctAddresses": 2,
-      "exampleTx": "d5c732c291df0cc7149bde2515b700bf6d8ac6b5dcbff3f4116caa61f73d31f9"
+      "sampleContract": "NY4PEzZ7VfjuayVeuhbiU3bk…",
+      "distinctAddresses": 4,
+      "exampleTx": "d90755f030d0b04517302b9ffc662664cd375ba85397aa0fdb508ea5daa88b22"
+    },
+    {
+      "template": "e239d1e148cc",
+      "txs": 48,
+      "names": [],
+      "sampleContract": "pfv8kG3uz6zuRRDNJY3Brbfm…",
+      "distinctAddresses": 8,
+      "exampleTx": "8287139fd9d27c05dc69542d3128caa7a7cee6848174b33c481e5d7d030903d4"
+    },
+    {
+      "template": "d7ca84304f28",
+      "txs": 42,
+      "names": [],
+      "sampleContract": "55KmJhDvMZW5RjTPiQNdeaxE…",
+      "distinctAddresses": 1,
+      "exampleTx": "082a2eb140a58865aaf5e6de53ec8ea4a827daf0e122587f2b44198321ec1e45"
     },
     {
       "template": "33d46c091a4f",
-      "txs": 16,
+      "txs": 33,
       "names": [],
       "sampleContract": "3gb1RZucekcRdda82TSNS4FZ…",
       "distinctAddresses": 1,
-      "exampleTx": "f377a827e69cb709c409be1855af3dd17096d0f39c933c8fe5f4dfcea1623633"
+      "exampleTx": "bbdd8be0b31166e61e539506f49eca937a9a2bd4c59f132ef97dc305bfda5e83"
     },
     {
       "template": "d54697dbc8b7",
-      "txs": 10,
+      "txs": 23,
       "names": [],
       "sampleContract": "SiDFfCzE1MKdUevq1vCRN1vA…",
       "distinctAddresses": 1,
-      "exampleTx": "d5c732c291df0cc7149bde2515b700bf6d8ac6b5dcbff3f4116caa61f73d31f9"
+      "exampleTx": "ce51178b0a42d265ddafee308c44da69b41320d54c61a3e727be6fb879cd559a"
     },
     {
-      "template": "e35c612846d2",
-      "txs": 10,
-      "names": [],
-      "sampleContract": "Wke4aWxQforMzSP67ijkbkFP…",
-      "distinctAddresses": 1,
-      "exampleTx": "c0b45d4d8ea3f071b9413a55534bac88c122f0ec22988e80e5cabe862b38bda2"
-    },
-    {
-      "template": "a336919d256c",
-      "txs": 8,
+      "template": "6585ad4babcb",
+      "txs": 22,
       "names": [],
       "sampleContract": null,
       "distinctAddresses": 0,
-      "exampleTx": "fc38bca0393dc11f7baa0520738d58bb10044f806a6c962826dc47cf72d7c190"
+      "exampleTx": "02b10c6c3f3c68b26a926f4f28ed14fed18530895c69ac67049a4365aac16a76"
+    },
+    {
+      "template": "954342b53a0e",
+      "txs": 22,
+      "names": [],
+      "sampleContract": "5sywJehakU3TJpiDu19miy4Z…",
+      "distinctAddresses": 4,
+      "exampleTx": "3662c438e36b7136efac5fc5346c7982d66a8719a38a45b19341ffcce8eb26ce"
+    },
+    {
+      "template": "f07231096ed0",
+      "txs": 21,
+      "names": [],
+      "sampleContract": null,
+      "distinctAddresses": 0,
+      "exampleTx": "55e6a87ec8391e10fa717c43137dff0d6c97b13f681003ff097e187b34d9e53c"
     }
   ],
   "unrecognized": [
     {
       "side": "spende",
-      "txs": 3118,
+      "txs": 3191,
       "template": "f42eb2743e9e",
       "names": [],
       "sampleContract": "WvonkGz7pj74cH7K3ZQvkwp9…",
       "distinctAddresses": 1,
-      "exampleTx": "dc6f97de257d85ea484a717aa32c9bc21345d69c0a8b1587ae69665fada5bf01"
+      "exampleTx": "8a077f229449e5508f53888b7379691a117c66cf868ed99a3da2aa829e5f3b46"
     },
     {
       "side": "spende",
-      "txs": 1074,
+      "txs": 752,
       "template": "e50cf660a7c4",
       "names": [],
       "sampleContract": "3VaP5ZZQFaC1ucEnpUue1Zfg…",
       "distinctAddresses": 1,
-      "exampleTx": "8e24962f836690573daf45a75280135ef0e61974994083ac2445cb203e97b2c2"
+      "exampleTx": "5b81b1af942958fc30c432a7d3e97e143a05be52e8215d40ea64acd602058766"
     },
     {
       "side": "spende",
-      "txs": 210,
+      "txs": 412,
+      "template": "3f10eb0f2e15",
+      "names": [],
+      "sampleContract": "2Eit2LFRqu2Mo33z3pYTJRHN…",
+      "distinctAddresses": 4,
+      "exampleTx": "475782a9eabc74d93cee092d45237e73f5ff3d87d49e287af573bfce6814dfd7"
+    },
+    {
+      "side": "spende",
+      "txs": 225,
       "template": "8592b8bdad09",
       "names": [],
       "sampleContract": "5r7K4icftQcNMNrkL5g8hCCr…",
       "distinctAddresses": 1,
-      "exampleTx": "5714ac7c501e3db1745207f4e027e77f27405166da0aa4fad2d565f26e27f049"
+      "exampleTx": "d9db6bc562bf8a6a11ced25d69d2332eedf1b8ad3e9be94c2221fc915d14da0b"
     },
     {
       "side": "spende",
-      "txs": 200,
-      "template": "1cee292189f3",
-      "names": [],
-      "sampleContract": "4CXJ3oDs6zN1V62Z2JoJjQbg…",
-      "distinctAddresses": 1,
-      "exampleTx": "26108f724cfcbf0bfc64187672a377a59e73f9dce5fcbe96dadd185e9c52cc2d"
-    },
-    {
-      "side": "spende",
-      "txs": 192,
+      "txs": 211,
       "template": "394220188790+8592b8bdad09",
       "names": [],
       "sampleContract": "5r7K4icftQcNMNrkL5g8hCCr…",
       "distinctAddresses": 2,
-      "exampleTx": "9971ba6f6c588ff23ca08c8ea5107e334f2a89908ba0f2feed6d13ae2ca150da"
+      "exampleTx": "1e4900f0dbf65599fcd804edcc0d72cc70d1ae225572498ec3efbd13c221951f"
     },
     {
       "side": "spende",
-      "txs": 192,
+      "txs": 209,
       "template": "6e44e34d8360",
       "names": [],
       "sampleContract": "foqgf3Ys6E6JCr9CA4KQM3H9…",
       "distinctAddresses": 1,
-      "exampleTx": "ad0dfaf4caf85e2c3d6f77fd5a66e5ab22fd796855bdd1ed9082f9bdef2f65cb"
+      "exampleTx": "2e73963fa0bf5a3ce85eb6045e5c3d4430fc97c3307be8edc057893c52a3e497"
     },
     {
       "side": "spende",
-      "txs": 183,
-      "template": "e239d1e148cc",
+      "txs": 195,
+      "template": "1cee292189f3",
       "names": [],
-      "sampleContract": "pfv8kG3uz6zuRRDNJY3Brbfm…",
-      "distinctAddresses": 7,
-      "exampleTx": "10b9d37e8400566e590d7af5438413d1453b6199bd4d531a98d6bd11ce9aaa21"
+      "sampleContract": "4CXJ3oDs6zN1V62Z2JoJjQbg…",
+      "distinctAddresses": 1,
+      "exampleTx": "eded32b6db7f200d2e610b98ad4cdc0a8958ff1d940d15ead3cf1db2f4cf5d3a"
     },
     {
       "side": "spende",
-      "txs": 146,
+      "txs": 188,
       "template": "633fca7a2f8a",
       "names": [],
       "sampleContract": "5dvtLSZsZvnb1Atoe1S2Wqxs…",
-      "distinctAddresses": 3,
-      "exampleTx": "4b8039f59f9adbc7fcd9a057b2f63c961963569bf56ebfcd1eb5ec6ee32a1c3f"
-    },
-    {
-      "side": "spende",
-      "txs": 144,
-      "template": "101d130eface",
-      "names": [],
-      "sampleContract": "66kN69eoEezGXj2LmTFQ6F9c…",
       "distinctAddresses": 1,
-      "exampleTx": "89be96903bd1625af58641d1bd57184a3813a037f1712bb50365ae54b57057d5"
-    },
-    {
-      "side": "crea",
-      "txs": 144,
-      "template": "101d130eface",
-      "names": [],
-      "sampleContract": "66kN69eoEezGXj2LmTFQ6F9c…",
-      "distinctAddresses": 1,
-      "exampleTx": "fc5cfd415009421a5bc37b4c3cd15b3d017322c6e5107c0412a44b8a66e2e487"
+      "exampleTx": "dbf9cec3445af2fa05e1321048e3d6b3bf4782eb7cb1db601aa0e0382e22233c"
     },
     {
       "side": "spende",
-      "txs": 105,
-      "template": "3f10eb0f2e15",
-      "names": [],
-      "sampleContract": "2Eit2LFRqu2Mo33z3pYTJRHN…",
-      "distinctAddresses": 2,
-      "exampleTx": "1427eda894d66fdfbb4f5e4f2e6b68fe74e2c96371cc1d648cc173bf7a7259db"
-    },
-    {
-      "side": "spende",
-      "txs": 89,
-      "template": "8bff37653257+e239d1e148cc",
-      "names": [],
-      "sampleContract": "pfv8kG3uz6zuRRDNJY3Brbfm…",
-      "distinctAddresses": 9,
-      "exampleTx": "8d7de5a5c551f29637d3cdc070ffaf5ae52df52b58683053b889bf189c502a4d"
-    },
-    {
-      "side": "spende",
-      "txs": 72,
-      "template": "73b47242d115",
-      "names": [],
-      "sampleContract": "Kbx9nExB6YLY9nPm63BnE4c8…",
-      "distinctAddresses": 1,
-      "exampleTx": "151944123c5a7d759ec98d0f5ca7e485a0b1954f5bac31dff90c075524ef6f2c"
-    },
-    {
-      "side": "spende",
-      "txs": 72,
-      "template": "633fca7a2f8a+8bff37653257",
-      "names": [],
-      "sampleContract": "5dvtLSZsZvnb1Atoe1S2Wqxs…",
-      "distinctAddresses": 6,
-      "exampleTx": "485bf365892ff0faa0d3976f4ceaced1c5531b6aa1b89c821f24f5c1c348fe60"
-    },
-    {
-      "side": "spende",
-      "txs": 37,
-      "template": "2d0998663197",
-      "names": [],
-      "sampleContract": "a3UNMCjJGBZ9PRyvgE4ALQxv…",
-      "distinctAddresses": 1,
-      "exampleTx": "7107518be0b5291b1b5811e828cc268bcadd8d81f0981c8abcb2cd0bd2fb5564"
-    },
-    {
-      "side": "spende",
-      "txs": 31,
+      "txs": 114,
       "template": "b47f1fa74eb1",
       "names": [],
       "sampleContract": "USNVj4qoyg7U7C6EpdFGHNzi…",
       "distinctAddresses": 1,
-      "exampleTx": "57a4fa1a0dd89ae7ecc7a1c75bc0966b8283f0056187b1cc207655c68c1531e8"
+      "exampleTx": "f6e893b5f8aaf292077652f7550649e412050ef209f09cbb875749724dab8788"
     },
     {
       "side": "crea",
-      "txs": 18,
-      "template": "224a885cc927",
+      "txs": 31,
+      "template": "101d130eface",
       "names": [],
-      "sampleContract": "4MQyMKvMbnCJG3aJ",
+      "sampleContract": "66kN69eoEezGXj2LmTFQ6F9c…",
       "distinctAddresses": 1,
-      "exampleTx": "74bdbbf023baca6e52ada03b3ede90c2d0ac9f1af7464635abd85ed849ff084a"
+      "exampleTx": "25dc93b572d640b2ac5af5f52291bb8f7a90d08e2ec69fc588af5a33cf1e1aa7"
     },
     {
       "side": "spende",
-      "txs": 18,
-      "template": "224a885cc927+633fca7a2f8a",
+      "txs": 31,
+      "template": "8bff37653257+e239d1e148cc",
       "names": [],
-      "sampleContract": "5dvtLSZsZvnb1Atoe1S2Wqxs…",
-      "distinctAddresses": 2,
-      "exampleTx": "bd6e9bc144880c76e2b95ce010e11b6f3e66275c59acc5db8bf2562a24c2e2b4"
+      "sampleContract": "pfv8kG3uz6zuRRDNJY3Brbfm…",
+      "distinctAddresses": 9,
+      "exampleTx": "abf05d123efe74a53f76f37713c4b6bf85da0372e7bae26273f2a0e131ffdcf3"
     },
     {
       "side": "spende",
-      "txs": 10,
-      "template": "3af561cd7437+3f10eb0f2e15+d54697dbc8b7",
-      "names": [],
-      "sampleContract": "NY4PEzZ7VfjxH2v4bXAdi6zE…",
-      "distinctAddresses": 5,
-      "exampleTx": "d5c732c291df0cc7149bde2515b700bf6d8ac6b5dcbff3f4116caa61f73d31f9"
-    },
-    {
-      "side": "spende",
-      "txs": 9,
+      "txs": 28,
       "template": "3af561cd7437",
       "names": [],
-      "sampleContract": "NY4PEzZ7VfjxH2v4bXAdi6zE…",
+      "sampleContract": "NY4PEzZ7VfjuayVeuhbiU3bk…",
+      "distinctAddresses": 4,
+      "exampleTx": "d90755f030d0b04517302b9ffc662664cd375ba85397aa0fdb508ea5daa88b22"
+    },
+    {
+      "side": "spende",
+      "txs": 28,
+      "template": "101d130eface",
+      "names": [],
+      "sampleContract": "66kN69eoEezGXj2LmTFQ6F9c…",
+      "distinctAddresses": 1,
+      "exampleTx": "564b48b09ebfaf4dcde108b3f39da3b90f16eb7e9c6acd8605f3a1f05e6a918b"
+    },
+    {
+      "side": "spende",
+      "txs": 26,
+      "template": "33d46c091a4f+8bff37653257",
+      "names": [],
+      "sampleContract": "3gb1RZucekcRdda82TSNS4FZ…",
+      "distinctAddresses": 5,
+      "exampleTx": "bbdd8be0b31166e61e539506f49eca937a9a2bd4c59f132ef97dc305bfda5e83"
+    },
+    {
+      "side": "spende",
+      "txs": 23,
+      "template": "3af561cd7437+3f10eb0f2e15+d54697dbc8b7",
+      "names": [],
+      "sampleContract": "NY4PEzZ7VfjtpACh7a9Nbxyy…",
+      "distinctAddresses": 9,
+      "exampleTx": "ce51178b0a42d265ddafee308c44da69b41320d54c61a3e727be6fb879cd559a"
+    },
+    {
+      "side": "spende",
+      "txs": 22,
+      "template": "7e301314b850",
+      "names": [],
+      "sampleContract": "biUW1qfC3haTMJBUqKkKHHoW…",
       "distinctAddresses": 2,
-      "exampleTx": "075efc175cd0843cdf495b30785bc14b9f4ad178c69c59d68df5f2e581a67bea"
+      "exampleTx": "b3b345d69d41b21c0f9ae2a5dff922f3180a50acedc19c64f403359b9f509256"
+    },
+    {
+      "side": "spende",
+      "txs": 20,
+      "template": "6585ad4babcb+f42eb2743e9e",
+      "names": [],
+      "sampleContract": "WvonkGz7pj74cH7K3ZQvkwp9…",
+      "distinctAddresses": 2,
+      "exampleTx": "02b10c6c3f3c68b26a926f4f28ed14fed18530895c69ac67049a4365aac16a76"
+    },
+    {
+      "side": "spende",
+      "txs": 19,
+      "template": "d129412e8bd6",
+      "names": [],
+      "sampleContract": "5ivrmzxYZnAwXXHDXZtf5Aox…",
+      "distinctAddresses": 4,
+      "exampleTx": "3af86f730653489c29a5be8fe8eb2c8bb8e34bb1bbcc02fee0f648b197244fa1"
+    },
+    {
+      "side": "spende",
+      "txs": 19,
+      "template": "633fca7a2f8a+8bff37653257",
+      "names": [],
+      "sampleContract": "5dvtLSZsZvnb1Atoe1S2Wqxs…",
+      "distinctAddresses": 4,
+      "exampleTx": "726dbd6176ca7521e904e476aad75f3e359090902295d9767f5ade0851ce6c96"
+    },
+    {
+      "side": "spende",
+      "txs": 19,
+      "template": "8bff37653257",
+      "names": [],
+      "sampleContract": "kFBAH8xZPQQ8KY7ivSJRgHcd…",
+      "distinctAddresses": 3,
+      "exampleTx": "729a95f1e57586561bd77bd1c1eb0861931f7ae8432ef6cb910468f47681c48e"
     }
   ]
 }
